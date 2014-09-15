@@ -51,3 +51,7 @@ HtmlListDefaultItemLabel - lists generator control default item, used by ListsGe
 * `Controllers` folder - folder for placing your controller classes (can  be any folder);
 * `Views` folder - folder for placing your views classes (can  be any folder);
 * `Templates/AcspNet/MessageBox` folder for MessageBox control (can be accessable via `Html.MessageBox` in controller) templates, this templates is used to generate error, informational or Ok message boxed.
+
+### Defaults
+
+* by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access, static files (css, js, images etc.) should be placed here
