@@ -1,7 +1,7 @@
 To create your first AcspNet application you can install [AcspNet project templates package](http://visualstudiogallery.msdn.microsoft.com/25a4534d-5a5b-4cce-aecf-523c3679a1c3) from visual studio online gallery.
-And the just use respective project templates.
+And then just use respective project templates.
 
-img
+![New project window](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted1.png)
 
 Then just compile (it will download required nuget packages at first build) and run it.
 
