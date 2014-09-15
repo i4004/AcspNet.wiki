@@ -55,3 +55,6 @@ HtmlListDefaultItemLabel - lists generator control default item, used by ListsGe
 ### Defaults
 
 * by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access. Static files (css, js, images etc.) should be placed here
+
+## Examples
+You can find example AcspNet application which is using controllers, views, templates, localization, js/css frameworks, authentication and so on [here](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
