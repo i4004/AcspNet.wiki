@@ -8,6 +8,7 @@ Then just compile (it will download required nuget packages at first build) and 
 #### Example of Katana application:
 
 New project structure:
+
 ![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted2.png)
 
 Start debugging and after launch you will see "Hello world!" in default web-site page:
@@ -29,7 +30,24 @@ public class Startup
 
 * `App_Data` folder - storage point for file-based data stores (for example string tables files);
 * `App_Data/StringTable.en.xml` - string table default file, contains string table localizable items;
+
+```xml
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<items>
+    <item name="SiteTitle" value="WebApplication5" />
+    <item name="FormTitleMessageBox" value="Information" />
+    <item name="HtmlListDefaultItemLabel" value="Not selected..." />
+</items>
+```
+SiteTitle - default and prefix site title, used by framework
+
+FormTitleMessageBox - message box control titles, used by MessageBox class
+
+HtmlListDefaultItemLabel - lists generator control default item, used by ListsGenerator class (can be accessable via `Html.ListsGenerator` in controller)
+
 * `Templates` - folder for storing HTML template files, should contain atleast `Master.tpl` file;
 * `Templates/Master.tpl` file - web-site master template file, typically contains base layout for web-site (html, header, body tags);
 * `Controllers` folder - folder for placing your controller classes (can  be any folder);
 * `Views` folder - folder for placing your views classes (can  be any folder);
+* `Templates/AcspNet/MessageBox` folder for MessageBox control (can be accessable via `Html.MessageBox` in controller) templates, this templates is used to generate error, informational or Ok message boxed.
