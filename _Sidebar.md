@@ -41,3 +41,7 @@
 1. [[Katana (ASP.NET/IIS) hosting example]]
 1. [[Nowin hosting example]]
 1. [[Windows=service hosting example]]
+
+## Extensions
+1. [[AcspNet.Json]]
+1. [[AcspNet.Owin.Security.AesDataProtectorProvider]]
