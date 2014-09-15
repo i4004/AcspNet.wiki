@@ -20,13 +20,13 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<!-- Default web-site language (default value is: en) -->
 	<add key="DefaultLanguage" value="en" />
 
-	<!-- Indicates what if no language is specified in cookie, then a user browser language should be set as current language for request (default value is: false) -->
+	<!-- Indicates what if no language is specified in cookie (by LanguageManager class), then an user browser language will be set as current language for request (default value is: false) -->
 	<add key="AcceptBrowserLanguage" value="true" />
 
 	<!-- Default HTML templates path (default value is: Templates) -->
 	<add key="DefaultTemplatesPath" value="MyTemplates/Templates" />
 
-	<!-- Indicates what HTML templates files should be loaded from assembly instead of template folder (default value is: false) -->
+	<!-- Indicates what HTML templates files should be loaded from assembly instead of templates folder (default value is: false) -->
 	<add key="LoadTemplatesFromAssembly" value="true" />
 
 	<!-- Default master template file name (default value is: Master.tpl) -->
@@ -47,13 +47,13 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<!-- Allowed static files paths (default value is: Styles, Scripts, Images, Content, fonts) -->
 	<add key="StaticFilesPaths" value="Content, Scripts, Images" />
 
-	<!-- String tables files (default value is: StringTable.xml) -->
+	<!-- String table files (default value is: StringTable.xml) -->
 	<add key="StringTableFiles" value="Titles.xml, Messages.xml" />
 
-	<!-- Indicates what framework should not set site title (defaut value is: false) -->
+	<!-- Indicates what framework should not automatically set a site title (defaut value is: false) -->
 	<add key="DisableAutomaticSiteTitleSet" value="true" />
 
-	<!-- Indicates what exception details should not be shown in case if framework catches and displays any exception (default value is: false) -->
+	<!-- Indicates what exception details should not be shown in case when framework catches and displays any exception (default value is: false) -->
 	<add key="HideExceptionDetails" value="true" />
 
 	<!-- Enables HTML templates in-memory cache (default value is: false) -->

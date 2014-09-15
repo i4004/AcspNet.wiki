@@ -28,7 +28,7 @@ public class Startup
 }
 ```
 
-* `App_Data` folder - storage point for file-based data stores (for example string tables files);
+* `App_Data` folder - storage point for file-based data stores (for example string table files);
 * `App_Data/StringTable.en.xml` - string table default file, contains string table localizable items;
 
 ```xml
@@ -42,16 +42,16 @@ public class Startup
 ```
 SiteTitle - default and prefix site title, used by framework
 
-FormTitleMessageBox - message box control titles, used by MessageBox class
+FormTitleMessageBox - message box control title, used by MessageBox class
 
-HtmlListDefaultItemLabel - lists generator control default item, used by ListsGenerator class (can be accessable via `Html.ListsGenerator` in controller)
+HtmlListDefaultItemLabel - lists generator control default item, used by ListsGenerator class
 
 * `Templates` - folder for storing HTML template files, should contain atleast `Master.tpl` file;
 * `Templates/Master.tpl` file - web-site master template file, typically contains base layout for web-site (html, header, body tags);
 * `Controllers` folder - folder for placing your controller classes (can  be any folder);
 * `Views` folder - folder for placing your views classes (can  be any folder);
-* `Templates/AcspNet/MessageBox` folder for MessageBox control (can be accessable via `Html.MessageBox` in controller) templates, this templates is used to generate error, informational or Ok message boxed.
+* `Templates/AcspNet/MessageBox` folder for MessageBox class templates, this templates is used to generate error, informational or Ok message boxed.
 
 ### Defaults
 
-* by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access, static files (css, js, images etc.) should be placed here
+* by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access. Static files (css, js, images etc.) should be placed here
