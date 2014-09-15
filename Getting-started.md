@@ -1,5 +1,5 @@
-To create your first AcspNet application you can install [AcspNet project templates package](http://visualstudiogallery.msdn.microsoft.com/25a4534d-5a5b-4cce-aecf-523c3679a1c3) from visual studio online gallery.
-And then just use respective project templates.
+To create your first AcspNet application you can install [AcspNet project templates package](http://visualstudiogallery.msdn.microsoft.com/25a4534d-5a5b-4cce-aecf-523c3679a1c3) from visual studio online gallery,
+and then just use respective project templates:
 
 ![New project window](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted1.png)
 
@@ -7,9 +7,12 @@ Then just compile (it will download required nuget packages at first build) and 
 
 #### Example of Katana application:
 
-img
+New project structure:
+![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted2.png)
 
-img
+Start debugging and after launch you will see "Hello world!" in default web-site page:
+
+![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted3.png)
 
 #### Typical AcspNet application consist of:
 * `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. AcspNet is also an owin middleware;
