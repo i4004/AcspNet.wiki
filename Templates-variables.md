@@ -7,7 +7,7 @@ Example: will be `http://mysite.org` if current page link is `http://mysite.org/
 * `{~}` - site virtual path
 
 Example: will be `/mysite` if current page link is `http://somedomain.org/mysite/add/user`
-will be `` if current page link is `http://somedomain.org/add/user`
+will be empty if current page link is `http://somedomain.org/add/user`
 
 * `{SV:TemplatesDir}` - templates location
 
