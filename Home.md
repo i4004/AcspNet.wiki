@@ -7,6 +7,6 @@ Welcome to the AcspNet wiki!
 * [Templates Localization](https://github.com/i4004/AcspNet/wiki/#)
 * [Model binding](https://github.com/i4004/AcspNet/wiki/#)
 * [AcspNet variables in templates](https://github.com/i4004/AcspNet/wiki/#)
-* [AcspNet configuration](https://github.com/i4004/AcspNet/wiki/#)
+* [Configuration](https://github.com/i4004/AcspNet/wiki/Configuration)
 * [Custom bootstrapper](https://github.com/i4004/AcspNet/wiki/#)
 * [Authentication](https://github.com/i4004/AcspNet/wiki/#)
