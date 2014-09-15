@@ -1,5 +1,6 @@
 ## Main info
 1. [[Getting Started]]
+2. [[Main AcspNet principles]]
 1. **AcspNet controllers**
  - [[Controllers basics]]
  - [[Controllers routing]]
