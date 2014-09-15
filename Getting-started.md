@@ -1,1 +1,32 @@
-initial
+To create your first AcspNet application you can install [AcspNet project templates package](http://visualstudiogallery.msdn.microsoft.com/25a4534d-5a5b-4cce-aecf-523c3679a1c3) from visual studio online gallery.
+And the just use respective project templates.
+
+img
+
+Then just compile (it will download required nuget packages at first build) and run it.
+
+#### Example of Katana application:
+
+img
+
+img
+
+#### Typical AcspNet application consist of:
+* `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. AcspNet is also an owin middleware;
+
+```csharp
+public class Startup
+{
+    public void Configuration(IAppBuilder app)
+    {
+       app.UseAcspNet();
+    }
+}
+```
+
+* `App_Data` folder - storage point for file-based data stores (for example string tables files);
+* `App_Data/StringTable.en.xml` - string table default file, contains string table localizable items;
+* `Templates` - folder for storing HTML template files, should contain atleast `Master.tpl` file;
+* `Templates/Master.tpl` file - web-site master template file, typically contains base layout for web-site (html, header, body tags);
+* `Controllers` folder - folder for placing your controller classes (can  be any folder);
+* `Views` folder - folder for placing your views classes (can  be any folder);
