@@ -39,7 +39,7 @@
 ## Examples
 1. [[AcspNet example application (self-hosted)]]
 1. [[Katana (ASP.NET/IIS) hosting example]]
-1. [[Nowin hosting example]]
+1. [[NOWIN hosting example]]
 1. [[Windows=service hosting example]]
 
 ## Extensions
