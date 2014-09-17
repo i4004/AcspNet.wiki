@@ -5,12 +5,12 @@ AcspNet have 4 types of controllers base classes:
 * `Controller<T>` - the same as `Controller` class, but can get view model from request. `T` - is a type of view model. View model can be accessed via this controller `T Model` property. View model will be parsed from request only on `T Model` first access;
 * `AsyncController<T>` - the same as `Controller<T>` but can process request asynchronously.
 
-Each user created controller must be derived from one of this controller classes and contains `Invoke` method.
+Each user created controller must be derived from one of this controller classes and contain `Invoke` method.
 This method will be called on request process.
 Each controller must return instance of some class derived from [ControllerResponse](https://github.com/i4004/AcspNet/blob/master/src/AcspNet/ControllerResponse.cs) type or null.
-Classes derived from `ControllerResponse` can do some actions, for example, puts template data to [DataCollector](https://github.com/i4004/AcspNet/blob/master/src/AcspNet/Modules/DataCollector.cs) (Main class for page HTML data collection) or redirects client to another page.
+Classes derived from `ControllerResponse` can do some actions, for example, to put template data to [DataCollector](https://github.com/i4004/AcspNet/blob/master/src/AcspNet/Modules/DataCollector.cs) (main class for page HTML data collection) or to redirect client to another page.
 
-[Here](https://github.com/i4004/AcspNet/wiki/Controllers-responses) is the list, description and examples of available controller responses by default.
+[Here](https://github.com/i4004/AcspNet/wiki/Controllers-responses) is the list, description and examples of available controller responses.
 
 ##### Example of controller which loads `Navbar.tpl` template file and puts it to `DataCollector` `Navbar` variable.
 
