@@ -63,4 +63,4 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<add key="StringTableMemoryCache" value="true" />
 ```
 
-[Next page >>](https://github.com/i4004/AcspNet/wiki/Templates-variables)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Working-with-templates) [Next page >>](https://github.com/i4004/AcspNet/wiki/Templates-variables)

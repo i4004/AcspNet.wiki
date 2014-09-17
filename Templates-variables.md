@@ -25,4 +25,4 @@ Example: will be `en` if `LanguageManager.Language` is `en`
 
 Example: will be `.en` if `LanguageManager.Language` is `en`
 
-[Next page >>](https://github.com/i4004/AcspNet/wiki/Static-content)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration) [Next page >>](https://github.com/i4004/AcspNet/wiki/Static-content)

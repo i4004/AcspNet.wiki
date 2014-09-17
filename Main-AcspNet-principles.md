@@ -14,4 +14,4 @@ If controller returns Redirect response of Ajax response etc. then the 5 step wi
 
 If current request is a request for static file and it is available for process, then the 2 step and above will be skipped.
 
-[Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-basics)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Getting-started) [Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-basics)
