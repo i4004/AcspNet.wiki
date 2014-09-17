@@ -24,3 +24,5 @@ Example: will be `en` if `LanguageManager.Language` is `en`
 * `{SV:LanguageExt}` - current request language with dot
 
 Example: will be `.en` if `LanguageManager.Language` is `en`
+
+[Next page >>](https://github.com/i4004/AcspNet/wiki/Static-content)

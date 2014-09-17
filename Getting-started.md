@@ -58,3 +58,5 @@ HtmlListDefaultItemLabel - lists generator control default item, used by ListsGe
 
 ## Examples
 You can find example AcspNet application which is using controllers, views, templates, localization, js/css frameworks, authentication and so on [here](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
+
+[Next page >>](https://github.com/i4004/AcspNet/wiki/Main-AcspNet-principles)
