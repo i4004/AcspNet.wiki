@@ -5,7 +5,6 @@
  - [[Controllers basics]]
  - [[Controllers attributes]]
  - [[Controllers routing]]
- - [[Controllers types]]
  - [[Controllers responses]]
  - [[Controllers properties (modules)]]
  - [[Controllers model binding]]
