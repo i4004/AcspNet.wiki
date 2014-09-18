@@ -3,7 +3,7 @@
 2. [[Main AcspNet principles]]
 1. **AcspNet controllers**
  - [[Controllers basics]]
- - [[Controller attributes]]
+ - [[Controllers attributes]]
  - [[Controllers routing]]
  - [[Controllers types]]
  - [[Controllers responses]]
