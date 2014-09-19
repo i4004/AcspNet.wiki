@@ -34,7 +34,7 @@
 1. [[Dependency Injection]]
 1. [[Custom AcspNet bootstrapper]]
 1. [[Custom controller response]]
-1. [[Mocking controller and views]]
+1. [[Mocking controllers and views]]
 1. [[Authentication]]
 
 ## Examples
