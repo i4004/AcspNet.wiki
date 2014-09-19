@@ -5,7 +5,7 @@ and then just use respective project templates:
 
 Then just compile (it will download required nuget packages at first build) and run it.
 
-#### Example of Katana application:
+### Example of Katana application:
 
 New project structure:
 
@@ -15,7 +15,7 @@ Start debugging and after launch you will see "Hello world!" in default web-site
 
 ![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted3.png)
 
-#### Typical AcspNet application consist of:
+### Typical AcspNet application consist of:
 * `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. AcspNet is also an owin middleware;
 
 ```csharp
@@ -56,7 +56,7 @@ HtmlListDefaultItemLabel - lists generator control default item, used by ListsGe
 
 * by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access. Static files (css, js, images etc.) should be placed here
 
-## Examples
+### Examples
 You can find example AcspNet application which is using controllers, views, templates, localization, js/css frameworks, authentication and so on [here](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
 
 [Next page >>](https://github.com/i4004/AcspNet/wiki/Main-AcspNet-principles)

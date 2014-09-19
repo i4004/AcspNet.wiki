@@ -14,7 +14,7 @@ To configure, just simply create `AcspNetSettings`section in config file:
 </configuration>
 ```
 
-##### Possible options:
+#### Possible options:
 
 ```xml
 	<!-- Default web-site language (default value is: en) -->

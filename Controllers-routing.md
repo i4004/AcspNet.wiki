@@ -2,7 +2,7 @@ In `Get`, `Post`, `Put` and `Delete` controller attributes you can specify a way
 
 If current request path is matched controller's path and request method (GET, POST etc.) only then controller will be executed, otherwise controller with Http404 attribute will be executed or HTTP 404 will be returned (if there is not controller with Http404 attribute).
 
-#### Basic routing
+### Basic routing
 
 * `"/"` - controller will process only default page requests, for example, if current URL is: http://mywebsite.com
 * `"/foo"` - controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
@@ -24,7 +24,7 @@ Multiple routes example:
 	}
 ```
 
-#### Controller dynamic parts
+### Controller dynamic parts
 
 In controller routing you can specify dynamic parts which will be parsed and converted to a variable, which then can be accessed via controller property `RouteParameters`:
 
@@ -49,7 +49,7 @@ Example:
 
 On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain 'foouser'.
 
-##### Specifying variable type:
+#### Specifying variable type:
 
 ```csharp
 	[Get("/user/edit/{id:int}")]

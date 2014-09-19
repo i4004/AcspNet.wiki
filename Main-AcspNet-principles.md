@@ -3,7 +3,7 @@ AcspNet uses [MVC pattern](https://en.wikipedia.org/wiki/Model-view-controller),
 It also uses similarity of [MVVM pattern](https://en.wikipedia.org/wiki/Model_View_ViewModel), so controllers can get view model from request via using `Controller<T>` And `AsyncController<T>` classes and Model property.
 And can send view model by [ITemplate.Model](https://github.com/i4004/Simplify/blob/master/src/Simplify.Templates/TemplateModelExtensions.cs) extension method to template.
 
-#### AcspNet pipeline
+### AcspNet pipeline
 
 1. AcspNet receives incoming HTTP request;
 2. Creates controllers instances via IOC container which can handle current request;
