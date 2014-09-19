@@ -6,7 +6,7 @@
  - [[Controllers attributes]]
  - [[Controllers routing]]
  - [[Controllers responses]]
- - [[Controllers properties (modules)]]
+ - [[Controllers properties]]
  - [[Controllers model binding]]
 1. **AcspNet views**
  - [[Views basics]]
@@ -34,7 +34,7 @@
 1. [[Dependency Injection]]
 1. [[Custom AcspNet bootstrapper]]
 1. [[Custom controller response]]
-1. [[Mocking controller and views]]
+1. [[Mocking controllers and views]]
 1. [[Authentication]]
 
 ## Examples
