@@ -4,10 +4,10 @@ If current request path is matched controller's path and request method (GET, PO
 
 #### Basic routing
 
-* `"/"` - controller will process only default page requests, for example, if current URL is: http://mywebsite.com;
-* `"/foo"` - controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo;
-* `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello;
-* `"foo"` - you can specify paths without slash.
+* `"/"` - controller will process only default page requests, for example, if current URL is: http://mywebsite.com
+* `"/foo"` - controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
+* `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello
+* `"foo"` - you can specify paths without slash
 
 Multiple routes example:
 
@@ -47,12 +47,11 @@ Example:
 	}
 ```
 
-On request like "`http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain 'foouser'.
+On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain 'foouser'.
 
 ##### Specifying variable type:
 
 ```csharp
-	// Controller will process both HTTP GET and POST request with "/foo" path
 	[Get("/user/edit/{id:int}")]
 	public class EditUserController : Controller
 	{
@@ -71,7 +70,7 @@ Current supported variables types is:
 * `int`
 * `decimal`
 
-If variables type is not specified, then it will be parsed as `string`
+If variables type is not specified, then it will be parsed as `string`.`	`
 
 If variable type is not matched with actual value, for example: controller path is `"/user/edit/{id:int}"`, actual URL: `"http://mywebsite.com/user/edit/foo"`
 ', then a controller with Http404 attribute will be executed (or HTTP 404 error returned).
