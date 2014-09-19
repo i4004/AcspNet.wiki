@@ -6,7 +6,7 @@
  - [[Controllers attributes]]
  - [[Controllers routing]]
  - [[Controllers responses]]
- - [[Controllers properties (modules)]]
+ - [[Controllers properties]]
  - [[Controllers model binding]]
 1. **AcspNet views**
  - [[Views basics]]
