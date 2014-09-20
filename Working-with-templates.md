@@ -1,6 +1,6 @@
 To work with HTML templates (load and do some data insertion) you should use [TemplateFactory](https://github.com/i4004/AcspNet/wiki/Template-factory) controller or view property.
 
-Template is a ``*.tpl` file what contains partial or full HTML content (actually can be any text data).
+Template is a `*.tpl` file what contains partial or full HTML content (actually can be any text data).
 
 Template factory loads a specified template from specified templates folder and returns an `ITemplate` interface.
 
