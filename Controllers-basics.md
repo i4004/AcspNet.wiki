@@ -62,4 +62,19 @@ public class NavbarController : AsyncController
 Then, after calling `await TemplateFactory.LoadAsync("Navbar")` method execution will be passed to another controller which also can handle current request, and them will be executed in paraller.
 At the end of execution of all controllers for current request, controller responses will be processed for each async controller (sync controllers responses is processed immediately after `Invoke` method finished its execution).
 
+### Accessing a views
+
+To access a view from controller you should use `GetView<T>()` method.
+
+```csharp
+public class MyController : Controller
+{
+	public override ControllerResponse Invoke()
+	{
+		var view = GetView<LoginView>();
+		...
+	}
+}
+```
+
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Main-AcspNet-principles) [Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-attributes)
