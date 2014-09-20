@@ -21,7 +21,7 @@
 1. [[Template factory]]
 1. [[Data collector]]
 1. [[String table]]
-1. [[Files reader]]
+1. [[File reader]]
 1. [[AcspNet context]]
 1. [[Environment]]
 1. [[Language manager]]
