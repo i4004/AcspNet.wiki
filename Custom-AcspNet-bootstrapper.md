@@ -1,4 +1,4 @@
-Each AcspNet framework class is replacable, you can create your implementation of any class and use it instead of, to do that, you should create a class in your web-site assembly derived from `BaseAcspNetBootstrapper` and the use provided methos to use your implemetation.
+Each AcspNet framework class is replaceable, you can create your implementation of any class and use it instead of, to do that, you should create a class in your web-site assembly derived from `BaseAcspNetBootstrapper` and the use provided methods to register your implementation.
 
 ### Basic types registration
 
@@ -42,7 +42,7 @@ public class MyBootstrapper : BaseAcspNetBootstrapper
 
 **`MyBootstrapper` class will be loaded by framework automatically when framework starts.**
 
-### Complicated types registration
+### Types with complex constructor registration
 
 Some AcspNet types only creating by register delegate of IOC container, for example, `StaticFilesRequestHandler`:
 
