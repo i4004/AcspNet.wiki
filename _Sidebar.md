@@ -40,7 +40,7 @@
 1. [[Custom view model validators]]
 
 ## Examples
-1. [[AcspNet example application (self-hosted)]]
+1. [AcspNet example application (self-hosted)](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
 1. [[Katana (ASP.NET/IIS) hosting example]]
 1. [[NOWIN hosting example]]
 1. [[Windows-service hosting example]]
