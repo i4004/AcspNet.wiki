@@ -10,7 +10,7 @@
  - [[Controllers model binding]]
 1. **AcspNet views**
  - [[Views basics]]
- - [[Views properties (modules)]]
+ - [[Views properties]]
 1. **AcspNet templates**
  - [[Working with templates]]
 1. [[AcspNet configuration]]
