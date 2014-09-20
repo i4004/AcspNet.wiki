@@ -20,4 +20,22 @@ public class LoggedUserPanelView : View
 }
 ```
 
+### Accessing a views
+
+You can access other views from a view, to do that you should use `GetView<T>()` method.
+
+```csharp
+public class LoggedUserPanelView : View
+{
+	public ITemplate Get(string userName)
+	{
+		var tpl = await TemplateFactory.Load("Shared/LoginPanel/LoggedUserPanel");
+
+		tpl.Add("SomePanel", GetView<SomePanel>().Get());
+
+		return tpl;
+	}
+}
+```
+
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-model-binding) [Next page >>](https://github.com/i4004/AcspNet/wiki/Views-properties)
