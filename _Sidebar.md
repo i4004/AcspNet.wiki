@@ -36,6 +36,8 @@
 1. [[Custom controller response]]
 1. [[Mocking controllers and views]]
 1. [[Authentication]]
+1. [[Custom view model binders]]
+1. [[Custom view model validators]]
 
 ## Examples
 1. [[AcspNet example application (self-hosted)]]
