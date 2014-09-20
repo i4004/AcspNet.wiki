@@ -9,6 +9,7 @@
 ### Logic of setting language
 
 On begin request:
+
 1. Set language from cookie;
 2. If there is no cookie language and [AcspNet configuration](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration) AcceptBrowserLanguage is true then browser language will be used;
 3. If browser language usage is disabled, then default language from AcspNet configuration will be used.
