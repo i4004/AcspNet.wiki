@@ -14,5 +14,4 @@ In addition to [controllers responses](https://github.com/i4004/AcspNet/wiki/Con
  - [MessageBox](https://github.com/i4004/AcspNet/wiki/Message-box) - message box HTML generator;
  - [ListsGenerator](https://github.com/i4004/AcspNet/wiki/Lists-generator) -  HTML ComboBox lists generator.
 
-
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-responses) [Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-model-binding)
