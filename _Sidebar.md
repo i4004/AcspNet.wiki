@@ -41,9 +41,9 @@
 
 ## Examples
 1. [AcspNet example application (self-hosted)](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
-1. [[Katana (ASP.NET/IIS) hosting example]]
-1. [[NOWIN hosting example]]
-1. [[Windows-service hosting example]]
+1. [Katana (ASP.NET/IIS) hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.Katana)
+1. [NOWIN hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.Nowin)
+1. [Windows-service hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.WindowsService)
 
 ## Extensions
 1. [[AcspNet.Json]]
