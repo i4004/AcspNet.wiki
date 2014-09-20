@@ -17,4 +17,4 @@ String table file example (StringTable.en.xml):
 </items>
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Data-collector) [Next page >>](https://github.com/i4004/AcspNet/wiki/Files-reader)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Data-collector) [Next page >>](https://github.com/i4004/AcspNet/wiki/File-reader)
