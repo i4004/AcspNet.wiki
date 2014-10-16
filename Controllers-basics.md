@@ -43,7 +43,7 @@ public class AboutController : Controller
 }
 ```
 
-[Here](https://github.com/i4004/AcspNet/wiki/Controller-attributes) is the list, description and examples of available controller attributes.
+[Here](https://github.com/i4004/AcspNet/wiki/Controllers-attributes) is the list, description and examples of available controller attributes.
 
 ### Async controllers
 
