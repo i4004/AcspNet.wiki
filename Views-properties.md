@@ -4,6 +4,7 @@ Available views properties:
 * [StringTable](https://github.com/i4004/AcspNet/wiki/String-table) - dynamic object for accessing string table items;
 * [StringTableManager](https://github.com/i4004/AcspNet/wiki/String-table) - string table module itself;
 * [Environment](https://github.com/i4004/AcspNet/wiki/Environment) - current request framework properties/environment variables (current templates path, data paths etc.);
+* SiteUrl - Site root url, for example: http://mysite.com or http://localhost/mysite/;
 * Language - current request language;
 * Html - Various HTML generation classes container
  - [MessageBox](https://github.com/i4004/AcspNet/wiki/Message-box) - message box HTML generator;

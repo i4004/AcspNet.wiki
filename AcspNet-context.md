@@ -1,5 +1,6 @@
 With `AcspNetContext` class you can access raw Microsoft OWIN context classes and current some current request data:
 
+* `Route` - current web-site route, for example: "/" or "/user/delete/15";
 * `SiteUrl` - current site URL, for example: `http://mysite.com` or `http://localhost/mysite/`;
 * `VirtualPath` - current site virtual path, for example: `/mysite`, if current site is places in virtual directory: `http://localhost/mysite/`;
 * `Context` - full `IOwinContext` context;
