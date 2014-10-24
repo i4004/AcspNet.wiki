@@ -17,4 +17,6 @@ String table file example (StringTable.en.xml):
 </items>
 ```
 
+Data from string table can be used programmatically via `StringTable` or `StringTableManager` controllers and views properties or directly in templates via `{StringTable.SomeValue}` syntax.
+
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Data-collector) [Next page >>](https://github.com/i4004/AcspNet/wiki/File-reader)
