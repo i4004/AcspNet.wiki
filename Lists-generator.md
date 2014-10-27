@@ -41,4 +41,4 @@
 </select>
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Message-box) [Next page >>](https://github.com/i4004/AcspNet/wiki/Dependency-Injection)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Message-box) [Next page >>](https://github.com/i4004/AcspNet/wiki/Diagnostics)

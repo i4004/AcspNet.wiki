@@ -5,4 +5,4 @@ If your controllers or views uses constructor injection, then you should registe
 
 Please refer to [Simplify.DI](https://github.com/i4004/Simplify/wiki/Simplify.DI) for registration details.
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Lists-generator) [Next page >>](https://github.com/i4004/AcspNet/wiki/Custom-AcspNet-bootstrapper)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Diagnostics) [Next page >>](https://github.com/i4004/AcspNet/wiki/Custom-AcspNet-bootstrapper)

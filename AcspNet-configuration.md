@@ -61,6 +61,9 @@ To configure, just simply create `AcspNetSettings`section in config file:
 
 	<!-- Enables string table in-memory cache (default value is: false) -->
 	<add key="StringTableMemoryCache" value="true" />
+
+	<!-- Enables tracing of all request (display request info in console/output window in VS) (default value is: false) -->
+	<add key="ConsoleTracing" value="true" />
 ```
 
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Working-with-templates) [Next page >>](https://github.com/i4004/AcspNet/wiki/Templates-variables)

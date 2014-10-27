@@ -31,6 +31,7 @@
  - [[Lists generator]]
 
 ## Extra
+1. [[Diagnostics]]
 1. [[Dependency Injection]]
 1. [[Custom AcspNet bootstrapper]]
 1. [[Custom controller response]]
