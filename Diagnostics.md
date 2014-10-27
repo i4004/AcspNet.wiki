@@ -30,9 +30,6 @@ You can manually process all request data
 		public void Configuration(IAppBuilder app)
 		{
 			app.UseAcspNet();
-			AcspNetOwinMiddleware.OnException += Ex;
-		}
-
 			AcspNetOwinMiddleware.OnTrace += OnTraceRequest;
 		}
 
