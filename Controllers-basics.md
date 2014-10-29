@@ -26,7 +26,7 @@ public class NavbarController :Controller
 
 If controller does not have any attributes, then it will run on each HTTP reqest.
 
-To set controller for handling only specific action and request type you can use controller attributes from [AcspNet.Attributes](https://github.com/i4004/AcspNet/tree/master/src/AcspNet/Attributes) namespace.
+To set controller for handling only specific action and request type you can use [controller attributes](https://github.com/i4004/AcspNet/wiki/Controllers-attributes) from [AcspNet.Attributes](https://github.com/i4004/AcspNet/tree/master/src/AcspNet/Attributes) namespace.
 
 ##### Example of controller which loads `About.tpl` template file and puts it to `DataCollector` `MainContent` variable.
 
