@@ -13,7 +13,7 @@ will be empty if current page link is `http://somedomain.org/add/user`
 
 Example: will be `Templates` if `Environment.TemplatesPath` is `Templates`
 
-* `{SV:Style}` - templates location
+* `{SV:Style}` - current site style
 
 Example: will be `Main` if `Environment.SiteStyle` is `Main`
 
