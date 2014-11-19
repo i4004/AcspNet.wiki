@@ -42,6 +42,6 @@ public class Startup
 }
 ```
 
-One example of custom model binder is [JsonModelBinder](https://github.com/i4004/AcspNet/blob/master/src/Extensions/AcspNet.Json/ModelBinding/Binders/JsonModelBinder.cs).
+One example of custom model binder is [JsonModelBinder](https://github.com/i4004/AcspNet.Json/blob/master/AcspNet.Json/ModelBinding/Binders/JsonModelBinder.cs).
 
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Authentication) [Next page >>](https://github.com/i4004/AcspNet/wiki/Custom-view-model-validators)
