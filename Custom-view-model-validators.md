@@ -44,4 +44,4 @@ public class Startup
 }
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Custom-view-model-binders)
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Custom-view-model-binders) [Next page >>](https://github.com/i4004/AcspNet/wiki/Additional-AcspNet-attributes)
