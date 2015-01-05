@@ -39,6 +39,7 @@
 1. [[Authentication]]
 1. [[Custom view model binders]]
 1. [[Custom view model validators]]
+1. [[Additional AcspNet attributes]]
 
 ## Examples
 1. [AcspNet example application (self-hosted)](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
