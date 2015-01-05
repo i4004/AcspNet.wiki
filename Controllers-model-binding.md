@@ -52,10 +52,11 @@ For JSON type of data you can use [JSON serializer](https://github.com/i4004/Acs
 
 ### Properties types
 
-Supported view model properties types by default: `string`, `bool`, `bool?`, `int`, `int?`, `decimal`, `decimal?`, `DateTime`, `DateTime?`.
+Supported view model properties types by default: `string`, `bool`, `bool?`, `int`, `int?`, `decimal`, `decimal?`, `DateTime`, `DateTime?`, `long`, `long?` and enum types.
+Also `IList<T>` properties supported where `T` is any type specified above.
 
-For `DateTime` serialization you can use `DateTimeFormat` attribute.
-By this attribute you can specify `DateTime` source data format, for example: `[DateTimeFormat("dd.MM.yyyy Hh:mm")]`
+For `DateTime` serialization you can use `Format` attribute.
+By this attribute you can specify `DateTime` source data format, for example: `[Format("dd.MM.yyyy Hh:mm")]`
 
 ### Properties validation
 
@@ -72,3 +73,26 @@ Available properties validation attributes by default:
 [Full example](https://github.com/i4004/AcspNet/blob/master/src/Examples/AcspNet.Examples.SelfHosted)
 
 [<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-properties) [Next page >>](https://github.com/i4004/AcspNet/wiki/Views-basics)
+
+### Additional attributes
+
+Specifying query data exact field name:
+
+Then `UserName` property will be binded to `LoginName` query field name instead of `UserName` field.
+
+```csharp
+public class LoginViewModel
+{
+	[BindProperty("LoginName")]
+	public string UserName { get; set; }
+}
+```
+
+Excluding property from binding:
+```csharp
+public class LoginViewModel
+{
+	[Exclude]
+	public string UserName { get; set; }
+}
+```
