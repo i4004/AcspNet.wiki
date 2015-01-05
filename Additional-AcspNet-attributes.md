@@ -1,7 +1,7 @@
 AcspNet have special attributes:
 
 * `[IgnoreControllers(...)]` - attribute which indicates what specified controller should be completely ignored by framework;
-* `[IgnoreTypesRegistration(...)]` - attribute which indicates what specified controller or view types should be excluded from IOC container registration;
+* `[IgnoreTypesRegistration(...)]` - attribute which indicates what specified controllers or views types should be excluded from IOC container registration.
 
 ### Examples
 
