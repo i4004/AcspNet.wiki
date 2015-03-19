@@ -7,7 +7,7 @@ If current request path is matched controller's path and request method (GET, PO
 * `"/"` - controller will process only default page requests, for example, if current URL is: http://mywebsite.com
 * `"/foo"` - controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
 * `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello
-* `"foo"` - you can specify paths without slash
+* `"foo"` - you can specify paths without starting slash
 
 Multiple routes example:
 
